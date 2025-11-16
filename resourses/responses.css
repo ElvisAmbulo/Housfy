@@ -1,0 +1,184 @@
+:root {
+    --textColor: #333;
+    /* --themeColor: rgb(129, 110, 3); */
+    --themeColor: #2870ec;
+}
+@media (max-width: 768px) {
+    .navlinks {
+        position: absolute;
+        left: -100%;
+        top: 60px;
+        flex-direction: column;
+        box-shadow: 0 0 4px var(--themeColor);
+        width: 150px;
+        height: 70vh;
+        z-index: 1;
+        background-color: #fff;
+    }
+    .dropDown {
+        position: static;
+        opacity: 1;
+        transform: none;
+        display: none;
+      }
+    
+    
+    .contactBtn {
+        display: none;
+    }
+
+    #contactDropDown {
+        display: block;
+        position: absolute;
+        bottom: 30px;
+        left: 10px;
+    }
+
+    /* hamburger */
+    #menu {
+        display: block;
+    }
+    #menu-toggle:checked ~ .navlinks {
+        left: 0;
+    }
+    #menu-toggle:checked ~ #menu {
+        display: none;
+    }
+    #menu-toggle:checked ~ #close {
+        display: block;
+    }
+
+    /* contact agent form in contact agent form*/
+    #contactAgent .contactForm {
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* ==== CONTACT US PAGE === */
+    .contactUs #contact_Form {
+        display: flex;
+        flex-direction: column;
+    }
+    .contactUs .contact_Form .getInTouch {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 500px) {
+    /* contact agent form in contact agent form */
+    #contactAgent .contactForm #name-mail {
+        display: flex;
+        flex-direction: column;
+    }
+    #contactAgent .contactForm input[type="text"],[type="email"] {
+        width: 100%;
+        padding: 3px;
+        margin-bottom: 5px;
+    }
+    #contactAgent .contactForm label {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    .heroSection {
+        flex-direction: column;
+    }
+    .hero {
+        margin: 20px;
+    }
+    .heroBtns {
+        position: absolute;
+        bottom: 0;
+    }
+    .whoWeAre {
+        position: absolute;
+        bottom: 30px;
+    }
+    
+    /* ==== SINGLE ITEM ==== */
+    .propertyDesc .top {
+        flex-direction: column;
+    }
+
+    
+    
+}
+@media (max-width: 685px) {
+    /* agents tab in index */
+    .agents .agentsGrid .agentCard {
+        max-width: 350px;
+        margin: 0 auto;
+    }
+}
+
+
+
+/* === GALLERY === */
+/* Medium screens */
+@media (max-width: 992px) {
+    .gallery {
+    grid-template-columns: repeat(3, 1fr);
+    }
+    .gallery img:first-child {
+    grid-column: 1 / span 2;
+    grid-row: 1 / span 2;
+    }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+    .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 180px;
+    }
+    /* Keep the first image large even on tablets */
+    .gallery img:first-child {
+    grid-column: 1 / span 2;
+    grid-row: 1 / span 2;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .gallery {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 200px;
+    }
+    .gallery img:first-child {
+    grid-column: auto;
+    grid-row: auto;
+    }
+
+    .lightbox img {
+    max-width: 60%;
+    max-height: 70%;
+    }
+
+    /* === FOOTER ===  */
+    .footer .top {
+        padding: 0;
+    }
+    .footer .newsLater {
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+    }
+    .footer .newsLater #left {
+        min-width: 200px;
+        flex-wrap: wrap;
+    }
+    .footer .newsLater .form {
+        flex-direction: column;
+        margin: 0 auto;
+        max-width: 250px;
+    }
+
+
+    /* === ABOUT PAGE === */
+    .aboutUsPage #row {
+        display: flex;
+        flex-direction: column;
+    }
+}

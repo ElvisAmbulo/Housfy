@@ -1,0 +1,69 @@
+ <div class="discoverImages">
+                <div class="leftImage">
+                    <img src="../images/leftImage.jpg" alt="" width="100%" height="100%">
+                </div>
+
+                <!-- right images -->
+                 <div class="leftImages">
+                    <div class="topImages">
+                        <div class="firstImage">
+                            <img src="../images/rightFirst.jpg" alt="">
+                        </div>
+                        <div class="secondImage">
+                            <img src="../images/rightSecond.jpg" alt="">
+                        </div>
+                    </div>
+                     <!-- left bottom image -->
+                    <div class="leftBottomImage">
+                        <img src="../images/leftBottom.jpg" alt="">
+                    </div>
+                 </div>
+                
+             </div>
+
+             <style>
+.dicover .discoverTop .contents {
+    font-size: 15px;
+    line-height: 1.5;
+}
+.discoverImages {
+    height: 70vh;
+    overflow: hidden;
+    margin: 10px auto;
+}
+.leftImage {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.topImages {
+    /* display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); */
+    display: flex;
+    gap: 10px;
+    height: 35vh;
+    overflow: hidden;
+}
+.firstImage, .secondImage {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+}
+img {
+    width: 100%;
+    height: 100%;
+}
+.leftBottomImage {
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+.leftBottomImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}                
+
+             </style>
